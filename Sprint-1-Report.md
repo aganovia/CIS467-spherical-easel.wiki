@@ -38,19 +38,13 @@ The focus of this first sprint was on unit testing. All members of the team plan
 
 The team planned to work on adding export functionality to the web application for Sprint 2. That plan has remained the same following Sprint 1. For all user stories associated with the Export epic, our estimation was at approximately 70 story points. Because we completed 41/47 story points during Sprint 1, we planned 40 story points to complete for Sprint 2, as shown in our velocity chart below.
 
-![](RackMultipart20220214-4-14oeefx_html_17dbe683cbef069b.png)
-
-##
-
-
-##
-
+![Screen Shot 2022-02-14 at 12 57 15 PM](https://user-images.githubusercontent.com/48222640/153926701-739aabc4-bdd9-439a-a182-174952122a70.png)
 
 ## Update of burn down chart
 
 [Burndown chart sprint 1](https://app.zenhub.com/workspaces/gv-mathematics-61e6c46ca793df00182c6fda/reports/burndown?entity=sprints&amp;milestoneId=Z2lkOi8vcmFwdG9yL1NwcmludC8yNTc1MDk&amp;invite=true)
 
-![](RackMultipart20220214-4-14oeefx_html_ad27a9baccfdf18e.png)
+![Screen Shot 2022-02-14 at 1 46 44 PM](https://user-images.githubusercontent.com/48222640/153926847-3e201563-f689-45a2-8cb8-55e98d5f1552.png)
 
 ## Teamwork Reflections
 
@@ -58,6 +52,8 @@ One of our team&#39;s strengths is consistent communication and meeting more tha
 
 One area of improvement for the team would be time management. Team members have been offloading much of the work towards the end of each week; most of our work hours occur on Thursdays. Going forward, we can get better at working progressively throughout the week or instead front-loading our work to more effectively manage our workloads.
 
-Conclusion
+## Conclusion
 
 Overall, our team has tested a wide variety of different features within the Spherical Easel app. These features range from testing point labels and display tools to testing the measurement tools and editing tools. Team members tested scenarios that were not previously tested in the application, and even discovered a significant bug (delete tool not working properly) while doing so, which was valuable to our sponsors. This process involved exploring how the app works and coming up with ways in which we could ensure the quality of each feature. This increased the total coverage of unit tests on the web application.
+
+[Here](https://github.com/aganovia/CIS467-spherical-easel/tree/sprint1) is the release of the application following sprint 1.
