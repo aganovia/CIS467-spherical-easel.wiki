@@ -20,7 +20,7 @@ The focus of this first sprint was on unit testing. All members of the team plan
 
 **Alexander Fang:** Feature 1 that was worked on was a delete tool test case. ([27f1778](https://github.com/aganovia/CIS467-spherical-easel/commit/27f1778d809298cabd2774b4ffe810c9a27f3bce)) This test tool targets a bug from the previous version causing the delete tool to not work. Feature 2 Alex worked on was ([4cda816](https://github.com/aganovia/CIS467-spherical-easel/commit/4cda81668e0cc6e44de953ca6b4e5b830af21b7c)). This test makes sure that points on ellipses do indeed show up. These tests ensure the project will run as expected and lead to the fixing of a major bug.
 
-**Jacob Sydlowski:** The test that Jacob worked on was the angle measurement tool. This measurement tool targets the testing of the angle handler. The angle handler has quite a few use cases on the spherical easel that need to be tested. Jacob worked on the triangle measurement tool used with the angle handler. These tests will provide feedback to make sure the angle handler is running properly.
+**Jacob Sydlowski:** The test that Jacob worked on was the angle measurement tool ([89f7060](https://github.com/aganovia/CIS467-spherical-easel/commit/89f7060bd3ff1bb647c1b3b482c9dc46de821d56)). This measurement tool targets the testing of the angle handler. The angle handler has quite a few use cases on the spherical easel that need to be tested. Jacob worked on the triangle measurement tool used with the angle handler. These tests will provide feedback to make sure the angle handler is running properly.
 
 ## Problems Encountered
 
