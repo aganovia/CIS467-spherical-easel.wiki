@@ -1,5 +1,3 @@
-# Sprint 3 Report
-
 Prepared by: Amela Aganovic, Dawson Herner, Alexander Fang, Jacob Sydlowski
 
 ## Intended Progress
