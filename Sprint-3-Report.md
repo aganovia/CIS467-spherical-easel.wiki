@@ -28,6 +28,8 @@ This is the second sprint the team has spent working on the export functionality
 
 As this sprint was only one week long, we planned around half the usual story points. Our first two sprints had around 40 story points each, so we planned 21 story points for Sprint 3 and completed 18 of them.
 
+We currently have 40 story points planned for Sprint 4 in line with our previous two-week sprints.
+
 [Velocity Chart: Sprint 3](https://app.zenhub.com/workspaces/gv-mathematics-61e6c46ca793df00182c6fda/reports/velocity?invite=true)
 
 ![Screen Shot 2022-03-15 at 9 08 34 AM](https://user-images.githubusercontent.com/48222640/158384688-7756f440-3aac-4114-88d9-3c72be9ccbd1.png)
