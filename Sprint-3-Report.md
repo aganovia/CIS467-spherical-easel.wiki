@@ -46,6 +46,6 @@ Our team meets regularly and we are in constant communication via Discord. We al
 
 Our team could perhaps improve on effort estimation. For instance, sometimes there are larger user stories that could be broken down into smaller ones. This is not too big of a concern, because we usually take care of the entire issue before the end of the sprint.
 
-Conclusion
+## Conclusion
 
 Overall, our team is happy with the work we were able to accomplish. We were able to clear almost all of our story points before spring break. In addition, we were able to complete about half as many story points as a standard 2 week sprint in 1 week, so our efficiency is stable. We have made great progress on the export feature and look forward to adding GIF as an export option in the future.
