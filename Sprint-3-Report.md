@@ -38,6 +38,8 @@ We currently have 40 story points planned for Sprint 4 in line with our previous
 
 ![Screen Shot 2022-03-15 at 9 10 03 AM](https://user-images.githubusercontent.com/48222640/158384781-2fcd8bf6-bf3b-444c-927c-338a8628fd74.png)
 
+Note: the last day of this sprint was Sunday, March 6.
+
 ## Teamwork Reflections
 
 Our team meets regularly and we are in constant communication via Discord. We also seek guidance from the sponsors and try to spread our work evenly throughout the sprint. We have great initiative and time management skills. We also are not afraid to try many new things like pair programming, which really helped us understand the code and move forward as a team. Subdividing into two sub-teams helped us work more efficiently and stay on the same page regarding progress.
