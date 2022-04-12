@@ -42,7 +42,7 @@ The focus of Sprint 6 will be completing all of the final deliverables for the c
 
 ![](RackMultipart20220412-4-97m5z8_html_fc113da786d29f03.png)
 
-## Update of burn down chart
+## Update of Burn Down Chart
 
 ![](https://i.imgur.com/WdRZzS8.png)
 
