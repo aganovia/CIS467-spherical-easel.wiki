@@ -40,6 +40,7 @@ Sprint 5 was our last sprint for development. The team had other epics planned f
 
 The focus of Sprint 6 will be completing all of the final deliverables for the course, such as the final title and abstract, demo video, lightning talk slides, final report, and final presentation. We will also ensure that our final repository is suitable to be handed off to our sponsors. We have fewer story points planned because the tasks shouldn&#39;t be as complex as they are time-consuming.
 
+## Update of Velocity Chart
 ![](RackMultipart20220412-4-97m5z8_html_fc113da786d29f03.png)
 
 ## Update of Burn Down Chart
