@@ -1,7 +1,7 @@
-[Spherical Easel Title and Abstract.docx](https://github.com/aganovia/CIS467-spherical-easel/files/8506918/Spherical.Easel.Title.and.Abstract.docx)
+[Spherical Easel Title and Abstract.docx](https://github.com/aganovia/CIS467-spherical-easel/files/8513373/Spherical.Easel.Title.and.Abstract.1.docx)
 
  
-Spherical Easel
+Spherical Easel: Exploring Spherical Geometry
 
 Team: Amela Aganovic, Alexander Fang, 
 Dawson Herner, and Jacob Sydlowski
