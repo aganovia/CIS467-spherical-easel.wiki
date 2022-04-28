@@ -1,6 +1,6 @@
 Prepared by Amela Aganovic, Alexander Fang, Dawson Herner, and Jacob Sydlowski
 
-# Abstract
+## Abstract
 
 With the ease at which web applications can currently be made in addition to the endless feature possibilities they provide, one area in which technology is becoming increasingly utilized is in education. Interactive educational tools are becoming more adopted in classrooms and especially relied upon in remote educational settings. Technology allows for a more dynamic and hands-on approach to learning. Interactive digital educational tools do not have the same restrictions as traditional pen and paper learning materials.
 
@@ -8,7 +8,7 @@ Spherical Easel, created by the GVSU School of Computing and Math Department, is
 
 Team GV Math made several contributions to Spherical Easel, which include testing various tools, allowing the user to export their constructions to specified formats and sizes, validating user input to meet certain requirements, and adding user interface elements to support the export feature. Spherical Easel has endless possibilities for helping students, teachers, and researchers learn spherical geometry.
 
-# Introduction
+## Introduction
 
 Spherical Easel provides users with an interface for exploring spherical geometry. It features an interactive spherical workspace in the center of the screen with a variety of tools for manipulating it.
 
@@ -150,7 +150,7 @@ With both SVG and PNG we had a few issues with sizing our constructions to the p
 
 ## Future Work
 
-## There is room for many more features. We would like to see the export to GIF and zoom export features fully implemented as we feel we have laid a good foundation for future teams to work on. Other features might include a favorite tools component as well as latex conversions. There is also a plan to create a classroom like environment where students and teachers will be able to interact on Spherical Easel.
+There is room for many more features. We would like to see the export to GIF and zoom export features fully implemented as we feel we have laid a good foundation for future teams to work on. Other features might include a favorite tools component as well as latex conversions. There is also a plan to create a classroom like environment where students and teachers will be able to interact on Spherical Easel.
 
 ## Key to Success
 
